@@ -9,3 +9,7 @@ The general way of working we have chosen is to have a monitored server we can a
 ## PCAP & JSON
 
 We attack the server via Docker services and create a PCAP in which are written the malicious request data gathered by Tshark. We then use a homemade script to translate the file from PCAP to JSON. That way, we have a easier time using it to create a dataset.
+
+## Identification
+
+Once we have a JSON file we can read, we tag it to identify which attack type it is (a SQL injection, bruteforce, ...).
